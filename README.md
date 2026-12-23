@@ -3,7 +3,7 @@
 # Hey, I'm Astha 👋
 
 <a href="https://asthaadhikari.com.np">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=800&color=F0A500&center=true&vCenter=true&width=600&lines=I+build+software+with+AI+agents.;LangGraph+%C2%B7+RAG+%C2%B7+MCP+%E2%80%94+in+production.;Computer+vision+%26+robotics+on+the+edge.;Research+papers+%E2%86%92+products+that+ship." alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=24&duration=3000&pause=1500&color=2F81F7&vCenter=true&width=560&height=40&lines=I+teach+computers+to+read+roads.;Pixels%2C+point+clouds+and+AI+agents.;From+research+papers+to+real+use." alt="I teach computers to read roads. Pixels, point clouds and AI agents. From research papers to real use." />
 </a>
 
 Data Scientist at **Veris** in Melbourne, Australia. I work on computer vision and LiDAR point clouds for road condition assessment.
